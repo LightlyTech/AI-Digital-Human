@@ -1,4 +1,7 @@
 # AI-Digital-Human
+
+## Permanent memory!
+
 A desktop AI persona terminal. Give it its own personality; it remembers what you tell it, manages your schedule and proactively reminds you. 
 
 [![Get From Microsoft](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/detail/9P917G2BHB0G)
